@@ -25,7 +25,7 @@ Turning a protection off, or pausing it, needs an administrator.
 Each release lists the installer's size and SHA-256. In PowerShell:
 
 ```powershell
-Get-FileHash .\Gatekeeper-Home-Setup-0.9.248.exe
+Get-FileHash .\Gatekeeper-Home-Setup-*.exe
 ```
 
 The result should match the SHA-256 on the release page.
@@ -36,7 +36,7 @@ This build is not code-signed yet, so Windows may show a "Windows protected your
 
 ## Remove it
 
-Windows Settings, Apps, Installed apps, ODRIP Gatekeeper Home, Uninstall.
+Windows Settings, Apps, Installed apps, ODRIP Gatekeeper Home, Uninstall. One window says what is removed, shows each step, and tells you when it is done.
 
 ## Third-party software
 
