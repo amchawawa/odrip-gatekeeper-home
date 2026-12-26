@@ -2,7 +2,7 @@
 
 Free antivirus protection for one Windows computer, from ODRIP Cybersecurity. Gatekeeper Home works on its own: it never connects to a control center, and nothing in it listens on the network.
 
-This repository holds the installer only. Each version is published under [Releases](../../releases/latest).
+This repository holds the installer, and for each version the signed note Gatekeeper reads before it updates itself. Each version is published under [Releases](../../releases/latest).
 
 ## Download
 
@@ -16,9 +16,18 @@ Get `Gatekeeper-Home-Setup-<version>.exe` from the [latest release](../../releas
 - Quarantine, scan history and a list of detections, with a way for an administrator to allow a file.
 - Lists the AI apps and script connections running on the computer.
 - Updates its virus definitions by itself from ClamAV's public mirrors.
+- Updates itself: see below.
 - Runs alongside Microsoft Defender.
 
 Turning a protection off, or pausing it, needs an administrator.
+
+## Automatic updates
+
+From version 0.9.256 on, Gatekeeper Home looks here about once a day for a newer version and installs it by itself. It only installs a file that carries both of ODRIP's signatures, one of them post-quantum. If a new version does not start properly, the earlier one is put back.
+
+Nothing about your computer is sent; it only asks for the file. An administrator can turn this off under Settings, Gatekeeper updates.
+
+Versions before 0.9.256 do not update themselves. Run the latest installer over them once.
 
 ## Check your download
 
